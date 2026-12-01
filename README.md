@@ -69,14 +69,6 @@ indicators, and writes a report, but never sends a deletion request.
 
 **Deletion changes protection policy and cannot be undone by this script.**
 
-## Offline regression checks
-
-```powershell
-.\Test-Remove-MdeFileIndicators.ps1
-```
-
-These checks use mocked HTTP calls and do not authenticate or contact Defender.
-
 ## API documentation
 
 - [Batch Delete Indicators](https://learn.microsoft.com/en-us/defender-endpoint/api/batch-delete-ti-indicators)
