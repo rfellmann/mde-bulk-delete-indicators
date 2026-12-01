@@ -1,0 +1,5 @@
+# Locally configured scripts and sensitive CSV inputs/reports.
+*.local.ps1
+*.csv
+!hashes.example.csv
+.mde-tests-*/
